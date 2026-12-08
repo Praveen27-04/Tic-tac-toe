@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="game-container">
+
+    <header class="header">
+      <h1>TIC <span>TAC</span> TOE</h1>
+      <p>Challenge your strategy</p>
+    </header>
+
+    <section class="mode-section">
+      <h2>Choose Game Mode</h2>
+      <div class="mode-buttons">
+        <button class="mode-btn active" id="twoPlayerBtn">
+          2 Players
+        </button>
+        <button class="mode-btn" id="cpuBtn">
+          Human vs CPU
+        </button>
+      </div>
+    </section>
+
+    <section class="scoreboard">
+      <div class="score-card x-card">
+        <span id="playerXName">PLAYER X</span>
+        <strong id="scoreX">0</strong>
+      </div>
+
+      <div class="score-card draw-card">
+        <span>DRAWS</span>
+        <strong id="scoreDraw">0</strong>
+      </div>
+
+      <div class="score-card o-card">
+        <span id="playerOName">PLAYER O</span>
+        <strong id="scoreO">0</strong>
+      </div>
+    </section>
+
+    <section class="status-section">
+      <p id="status">Player X's turn</p>
+      <div class="turn-indicator" id="turnIndicator">X</div>
+    </section>
+
+    <section class="board" id="board" aria-label="Tic Tac Toe board">
+      <!-- Grid cells are created by JavaScript -->
+    </section>
+
+    <section class="result-section">
+      <p id="resultMessage">Make your first move!</p>
+    </section>
+
+    <section class="controls">
+      <button id="resetBtn" class="reset-btn">↻ Reset Round</button>
+      <button id="newGameBtn" class="new-game-btn">New Game</button>
+    </section>
+
+    <footer>
+      <p>Made with HTML, CSS & JavaScript</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
